@@ -18,6 +18,6 @@ Use **xslDoc-maven-plugin** as a report plugin, and make your XSL documentation 
 
 When you execute mvn site, it adds a new report, **XSL Documentation**.
 
-xslDoc-maven-plugin uses [xsl-doc](https://github.com/cmarchand/xsl-doc) behind the scene to generate documentation. If you have problems with documentation (you will have !), please file issues to [xsl-doc issues](https://github.com/cmarchand/xsl-doc/issues) ; if you have other problems with plugin, file issues [here](https://github.com/cmarchand/xslDoc-maven-plugin/issues).
+xslDoc-maven-plugin uses [xsl-doc](https://github.com/cmarchand/xsl-doc/wiki) behind the scene to generate documentation. If you have problems with documentation (you will have !), please file issues to [xsl-doc issues](https://github.com/cmarchand/xsl-doc/issues) ; if you have other problems with plugin, file issues [here](https://github.com/cmarchand/xslDoc-maven-plugin/issues).
 
 Have fun !
