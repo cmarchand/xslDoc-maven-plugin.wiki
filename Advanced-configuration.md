@@ -7,7 +7,7 @@ By default, **xslDoc-maven-plugin** searches for xsl files in src/main/xsl. If y
     <plugin>
       <groupId>top.marchand.xml</groupId>
       <artifactId>xslDoc-maven-plugin</artifactId>
-      <version>0.2-SNAPSHOT</version>
+      <version>0.2</version>
       <configuration>
         <xslDirectory>src/main/program1/xsl</xslDirectory>
       </configuration>
@@ -18,7 +18,7 @@ If you have many folders that contains xsl, you can define this like this :
     <plugin>
       <groupId>top.marchand.xml</groupId>
       <artifactId>xslDoc-maven-plugin</artifactId>
-      <version>0.2-SNAPSHOT</version>
+      <version>0.2</version>
       <configuration>
         <xslDirectories>
           <xslDirectory>src/main/program1/xsl</xslDirectory>
@@ -34,7 +34,7 @@ If you want to debug, and see the generated [gaulois-pipe](https://github.com/cm
     <plugin>
       <groupId>top.marchand.xml</groupId>
       <artifactId>xslDoc-maven-plugin</artifactId>
-      <version>0.2-SNAPSHOT</version>
+      <version>0.2</version>
       <configuration>
         <keepConfigFile>true</keepConfigFile>
       </configuration>
