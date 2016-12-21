@@ -11,7 +11,7 @@ Use **xslDoc-maven-plugin** as a report plugin, and make your XSL documentation 
         <plugin>
           <groupId>top.marchand.xml</groupId>
           <artifactId>xslDoc-maven-plugin</artifactId>
-          <version>0.2</version>
+          <version>0.5</version>
         </plugin>
       </plugins>
     </reporting>
