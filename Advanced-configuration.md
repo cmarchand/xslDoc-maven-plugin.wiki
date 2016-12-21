@@ -7,9 +7,12 @@ By default, **xslDoc-maven-plugin** searches for xsl files in src/main/xsl. If y
     <plugin>
       <groupId>top.marchand.xml</groupId>
       <artifactId>xslDoc-maven-plugin</artifactId>
-      <version>0.2</version>
+      <version>0.5</version>
       <configuration>
-        <xslDirectory>src/main/program1/xsl</xslDirectory>
+        <xslDirEntries>
+          <xslDirEntry>
+            <xslDirectory>src/main/CopieEtCreationBase</xslDirectory>
+          </xslDirEntry>
       </configuration>
     </plugin>
 
@@ -18,23 +21,45 @@ If you have many folders that contains xsl, you can define this like this :
     <plugin>
       <groupId>top.marchand.xml</groupId>
       <artifactId>xslDoc-maven-plugin</artifactId>
-      <version>0.2</version>
+      <version>0.5</version>
       <configuration>
-        <xslDirectories>
-          <xslDirectory>src/main/program1/xsl</xslDirectory>
-          <xslDirectory>src/main/program2/xsl</xslDirectory>
-        </xslDirectories>
+        <xslDirEntries>
+          <xslDirEntry>
+            <xslDirectory>src/main/CopieEtCreationBase</xslDirectory>
+          </xslDirEntry>
+          <xslDirEntry>
+            <xslDirectory>src/main/CheckBC/xslt</xslDirectory>
+          </xslDirEntry>
       </configuration>
     </plugin>
 
-You **can not** use both _xslDirectory_ and _xslDirectories_ ; if you do so, only xslDirectories will be used.
+If you want to keep directories in index page generated, you can specify the number of directories level to keep ; it only affect the display on the index page.
+
+    <plugin>
+      <groupId>top.marchand.xml</groupId>
+      <artifactId>xslDoc-maven-plugin</artifactId>
+      <version>0.5</version>
+      <configuration>
+        <xslDirEntries>
+          <xslDirEntry>
+            <xslDirectory>src/main/CopieEtCreationBase</xslDirectory>
+            <levelsToKeep>1</levelsToKeep>
+          </xslDirEntry>
+          <xslDirEntry>
+            <xslDirectory>src/main/CheckBC/xslt</xslDirectory>
+            <levelsToKeep>2</levelsToKeep>
+          </xslDirEntry>
+      </configuration>
+    </plugin>
+
+Hence, you will have a Directory CopieEtCreationBase, with its XSL undier, then a directory CheckBC/slt with its XSL under. If you do not, all XSL from various directories will be mixed under the same root.
 
 If you want to debug, and see the generated [gaulois-pipe](https://github.com/cmarchand/gaulois-pipe/wiki) config file, you can ask the plugin to not remove it :
 
     <plugin>
       <groupId>top.marchand.xml</groupId>
       <artifactId>xslDoc-maven-plugin</artifactId>
-      <version>0.2</version>
+      <version>0.5</version>
       <configuration>
         <keepConfigFile>true</keepConfigFile>
       </configuration>
