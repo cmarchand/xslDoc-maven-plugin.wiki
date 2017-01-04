@@ -7,7 +7,7 @@ By default, **xslDoc-maven-plugin** searches for xsl files in src/main/xsl. If y
     <plugin>
       <groupId>top.marchand.xml</groupId>
       <artifactId>xslDoc-maven-plugin</artifactId>
-      <version>0.5</version>
+      <version>0.6</version>
       <configuration>
         <xslDirEntries>
           <xslDirEntry>
@@ -21,7 +21,7 @@ If you have many folders that contains xsl, you can define this like this :
     <plugin>
       <groupId>top.marchand.xml</groupId>
       <artifactId>xslDoc-maven-plugin</artifactId>
-      <version>0.5</version>
+      <version>0.6</version>
       <configuration>
         <xslDirEntries>
           <xslDirEntry>
@@ -38,7 +38,7 @@ If you want to keep directories in index page generated, you can specify the num
     <plugin>
       <groupId>top.marchand.xml</groupId>
       <artifactId>xslDoc-maven-plugin</artifactId>
-      <version>0.5</version>
+      <version>0.6</version>
       <configuration>
         <xslDirEntries>
           <xslDirEntry>
@@ -59,7 +59,7 @@ If you want to debug, and see the generated [gaulois-pipe](https://github.com/cm
     <plugin>
       <groupId>top.marchand.xml</groupId>
       <artifactId>xslDoc-maven-plugin</artifactId>
-      <version>0.5</version>
+      <version>0.6</version>
       <configuration>
         <keepConfigFile>true</keepConfigFile>
       </configuration>
